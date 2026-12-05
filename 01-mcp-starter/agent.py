@@ -52,7 +52,7 @@ def build_llm():
         from langchain_ollama import ChatOllama
 
         # llama3.1:8b is a solid general-purpose model with reliable tool calling.
-        # Pod 3 (code agents): try model="qwen2.5-coder:7b".
+        # Code assistants (Research & Code Assistants track): try model="qwen2.5-coder:7b".
         # temperature=0 makes tool calls more deterministic and easier to debug.
         return ChatOllama(
             model=os.getenv("OLLAMA_MODEL", "llama3.1:8b"),

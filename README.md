@@ -1,12 +1,13 @@
 # ArQ × NEAR AI — Builder Kit
 
-Starter code for the **6-month AI Agent Builder Cohort** (22 student teams).
+Starter code for the **6-month AI Agent Builder Cohort** (18 student teams).
 
 Everything here is **local-first**: by default it runs on your laptop against
 [Ollama](04-local-first/ollama_setup.md) and costs **$0**. You only point it at
 NEAR AI Cloud once your agent works and you're ready to demo or ship.
 
-> **Why local-first?** Each team gets **$5/month** of NEAR AI Cloud credits.
+> **Why local-first?** Each member is planned to get **US $5/month** of NEAR AI
+> Cloud credits (up to $20 for a team of four; still to be confirmed).
 > That's plenty for demos and final testing. It is *not* enough for debugging
 > loops, prompt tweaking, or a runaway agent calling a tool 400 times. Make
 > those mistakes on Ollama, where they're free.
@@ -22,7 +23,7 @@ ollama pull qwen2.5-coder:7b
 
 # 2. Run the MCP starter agent
 cd 01-mcp-starter
-python -m venv .venv && source .venv/bin/activate
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python agent.py "Is room LH-101 free tomorrow at 10:00?"
 ```
@@ -40,16 +41,15 @@ python agent.py "Is room LH-101 free tomorrow at 10:00?"
 
 ---
 
-## Mentorship pods: where to focus
+## Cohort tracks: where to focus
 
-| Pod | Theme | Focus folders | Notes |
-|---|---|---|---|
-| **Pod 1** | Safe / Private agents | `02-ironclaw-sandbox/`, `03-attestation/` | Tight sandbox policies, and showing users a verifiable "runs in a TEE" badge |
-| **Pod 2** | Research agents | `01-mcp-starter/` | Build MCP tools for search, papers, and data sources |
-| **Pod 3** | Code agents | `01-mcp-starter/` | Use `qwen2.5-coder:7b` locally; build tools for repos, tests, and linters |
-| **Pod 4** | Operations agents | `01-mcp-starter/`, IronClaw connectors (`02-ironclaw-sandbox/`) | Real-world connectors (calendars, sheets, ticketing) behind network allowlists |
-| **Pod 5** | Open-model agents | `01-mcp-starter/`, local Ollama routing (`04-local-first/`) | Compare open-weight models; route by task |
-| **Pod 6** | Multi-modal agents | `01-mcp-starter/`, local Ollama routing (`04-local-first/`) | Vision/audio models via Ollama, then TEE-hosted vision models on NEAR AI |
+| Track | Focus folders | Notes |
+|---|---|---|
+| **Safe & Controlled AI** | `02-ironclaw-sandbox/` | Tight sandbox policies, human approval for risky actions, loop caps |
+| **Private & Verifiable AI** | `02-ironclaw-sandbox/`, `03-attestation/` | TEE-hosted models only, and a verifiable "runs in a TEE" badge for users |
+| **Research & Code Assistants** | `01-mcp-starter/` | MCP tools for search, papers and data sources. For code, use `qwen2.5-coder:7b` locally with tools for repos, tests and linters |
+| **Campus & Industrial Operations** | `01-mcp-starter/`, IronClaw connectors (`02-ironclaw-sandbox/`) | Real-world connectors (calendars, sheets, ticketing) behind network allowlists. Anything that writes needs human approval |
+| **Open Innovation** | `01-mcp-starter/`, local Ollama routing (`04-local-first/`) | Anything else: compare open-weight models, route by task, or go multi-modal with vision models |
 
 ---
 
@@ -71,7 +71,7 @@ switch.
 
 ---
 
-## Security ground rules (all pods)
+## Security ground rules (all tracks)
 
 1. **Never commit secrets.** API keys go in `.env` (already in `.gitignore`).
 2. **Tools run sandboxed.** If a tool touches the network or the filesystem, it

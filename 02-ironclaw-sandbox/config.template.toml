@@ -70,8 +70,8 @@ model       = "llama3.1:8b"            # Code agents: "qwen2.5-coder:7b"
 # BUDGET: stop a runaway agent from burning your credits
 # -----------------------------------------------------------------------------
 # IronClaw caps spend in USD rather than by iteration count. 0 = unlimited.
-# Compiled defaults are $5/day per user and $2/day per project. Each team gets
-# $5/month on NEAR AI, so cap far below that.
+# Compiled defaults are $5/day per user and $2/day per project. Each member is
+# planned to get $5/month on NEAR AI (to be confirmed), so cap far below that.
 [budget]
 user_daily_usd    = 0.50
 project_daily_usd = 0.50

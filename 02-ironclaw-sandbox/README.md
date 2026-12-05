@@ -65,6 +65,6 @@ ironclaw serve
 - **Unknown manifest fields are rejected.** Stick to fields from the docs or
   the shipped manifests in
   [nearai/ironclaw](https://github.com/nearai/ironclaw/tree/main/crates/extensions/packages).
-- **Pod 4 connectors:** add one package per connector, each with its own tight
+- **Campus & Industrial Operations connectors:** add one package per connector, each with its own tight
   `network_targets`. Any tool that writes (books, sends, deletes) needs
   `"external_write"` in `effects` and `default_permission = "ask"`.

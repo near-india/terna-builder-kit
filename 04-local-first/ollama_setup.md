@@ -23,7 +23,7 @@ It listens on `http://localhost:11434`.
 
 ```bash
 ollama pull llama3.1:8b        # general-purpose, good tool calling (~4.9 GB)
-ollama pull qwen2.5-coder:7b   # code-focused, good for Pod 3 (~4.7 GB)
+ollama pull qwen2.5-coder:7b   # code-focused, good for code assistants (~4.7 GB)
 ```
 
 Pull them on campus Wi-Fi, not mobile data.
@@ -60,7 +60,7 @@ curl http://localhost:11434/api/chat -d '{
 |---|---|---|
 | General agent / tool calling | `llama3.1:8b` | `z-ai/glm-5.3-flash` |
 | Code generation / review | `qwen2.5-coder:7b` | `Qwen/Qwen3.6-35B-A3B-FP8` |
-| Vision (Pod 6) | `llama3.2-vision`, `qwen2.5vl` | `Qwen/Qwen3-VL-30B-A3B-Instruct` (no tool calling), or `z-ai/glm-5.3-flash` (accepts images) |
+| Vision (multi-modal projects) | `llama3.2-vision`, `qwen2.5vl` | `Qwen/Qwen3-VL-30B-A3B-Instruct` (no tool calling), or `z-ai/glm-5.3-flash` (accepts images) |
 
 NEAR AI's model list changes. Check `curl -s https://cloud-api.near.ai/v1/models`
 and pick only TEE-hosted models (TEE badge at cloud.near.ai/models). Some
