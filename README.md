@@ -16,6 +16,8 @@ NEAR AI Cloud once your agent works and you're ready to demo or ship.
 
 ## Quick start
 
+New to this? Follow **[GETTING_STARTED.md](GETTING_STARTED.md)**: a one-hour, step-by-step guide for Windows and macOS, from your team's copy to your own first tool.
+
 ```bash
 # 1. Install Ollama and pull the two baseline models (see 04-local-first/)
 ollama pull llama3.1:8b
