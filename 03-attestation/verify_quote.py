@@ -2,11 +2,13 @@
 03-attestation / verify_quote.py
 ================================
 
-CONCEPTUAL DEMO: how a client verifies an Intel TDX attestation quote before
-trusting a NEAR AI Private TEE with user data.
+DEMO ONLY: how a client verifies an Intel TDX attestation quote before trusting
+a NEAR AI Private TEE with user data. This script makes its own mock quote and
+never contacts NEAR AI, so its result proves nothing about a real model. To
+check a real one, follow README.md in this folder.
 
     pip install -r requirements.txt
-    python verify_quote.py            # valid quote   -> "Verified Secure"
+    python verify_quote.py            # valid quote   -> mock checks pass
     python verify_quote.py --tamper   # modified quote -> rejected
 
 THE PROBLEM
@@ -38,7 +40,7 @@ WHAT THIS SCRIPT DOES (real flow -> our simplified mock)
   6. All pass -> show the badge.
 
 IN PRODUCTION: don't hand-roll this. Use Intel's DCAP Quote Verification
-Library, or the verification tooling/endpoints NEAR AI provides, and pin
+Library, or NEAR AI's own verifier (steps in README.md), and pin
 Intel's real root CA and check TCB status and revocation (CRLs). This file
 exists so you understand what those tools are doing for you.
 """
@@ -230,11 +232,11 @@ def main() -> None:
     print()
     if ok:
         print("  ╔══════════════════════════════════════╗")
-        print("  ║   ✅  VERIFIED SECURE · Intel TDX     ║")
-        print("  ║   Safe to send prompts to this TEE   ║")
+        print("  ║   DEMO ONLY · mock checks passed     ║")
+        print("  ║   No real TEE or model was checked   ║")
         print("  ╚══════════════════════════════════════╝")
     else:
-        print("  ❌  ATTESTATION FAILED. Do NOT send user data to this endpoint.")
+        print("  DEMO ONLY · mock checks failed. With a real quote: do NOT send user data.")
         sys.exit(1)
 
 
