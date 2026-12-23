@@ -60,7 +60,8 @@ ironclaw serve
   packaged as extensions (an `[mcp]` section in a manifest), not listed in
   config.
 - **No `require_attestation` setting exists.** Verify the NEAR AI TEE quote
-  yourself with [`../03-attestation`](../03-attestation/).
+  yourself with the real check in [`../03-attestation`](../03-attestation/README.md#check-a-real-model),
+  not the demo script.
 - **No max-iterations setting exists.** Use the `[budget]` caps instead.
 - **Unknown manifest fields are rejected.** Stick to fields from the docs or
   the shipped manifests in

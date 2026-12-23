@@ -76,7 +76,7 @@ def build_llm():
         # ROUTING REALITY, so you don't burn credits or overclaim privacy:
         #   * TEE-hosted models run on NEAR AI's own GPUs inside Intel TDX
         #     confidential VMs, with attestation you can verify (see
-        #     ../03-attestation). Look for the TEE badge at
+        #     "Check a real model" in ../03-attestation/README.md). Look for the TEE badge at
         #     https://cloud.near.ai/models (in /v1/models they currently show
         #     owned_by == "nearai"). Good picks with tool calling:
         #     z-ai/glm-5.3-flash (cheapest), Qwen/Qwen3.6-35B-A3B-FP8.

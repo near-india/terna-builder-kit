@@ -38,7 +38,7 @@ python agent.py "Is room LH-101 free tomorrow at 10:00?"
 |---|---|---|
 | [`01-mcp-starter/`](01-mcp-starter/) | A FastMCP tool server plus a LangGraph ReAct agent that talks to it over stdio | The basic building block: an LLM that can call your tools through a standard protocol |
 | [`02-ironclaw-sandbox/`](02-ironclaw-sandbox/) | An IronClaw runtime config template and a sandboxed WASM tool package | Tools run in a locked box with CPU, memory, and network limits, so a bad tool can't hurt the host |
-| [`03-attestation/`](03-attestation/) | A conceptual Intel TDX quote verifier | How you *prove* a model really runs inside a NEAR AI TEE |
+| [`03-attestation/`](03-attestation/) | A demo Intel TDX quote verifier, plus steps for checking a real model | How you *prove* a model really runs inside a NEAR AI TEE |
 | [`04-local-first/`](04-local-first/) | Ollama setup guide | Your $0 dev environment |
 
 ---

@@ -54,7 +54,8 @@ model       = "llama3.1:8b"            # Code agents: "qwen2.5-coder:7b"
 # run on NEAR AI's own GPUs inside Intel TDX confidential VMs, so prompts and
 # outputs are hidden even from the host operator, and the hardware produces an
 # attestation quote you can verify. IronClaw has no built-in "require
-# attestation" switch: verify the quote yourself with ../03-attestation.
+# attestation" switch: verify the quote yourself. Follow "Check a real model" in
+# ../03-attestation/README.md (verify_quote.py there is only a demo).
 #
 # Every other model in the catalog (GPT, Claude, Gemini, and some open models
 # like DeepSeek and Kimi) is proxied to another provider. Only NEAR's gateway
